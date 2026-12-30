@@ -48,3 +48,5 @@ footer .insta:hover{background:var(--gold);color:#000}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 
 .center>p.ender{font-size:.85rem;margin-top:-.75rem}
+
+.spaces .largo{grid-column:1/-1}.spaces .largo img{height:480px;object-position:50% 40%}@media(max-width:800px){.spaces .largo img{height:auto}}
