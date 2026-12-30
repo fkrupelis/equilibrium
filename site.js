@@ -16,6 +16,18 @@ var menu = document.querySelector('.menu'), nav = document.getElementById('nav')
 menu.addEventListener('click', function () {
   menu.setAttribute('aria-expanded', nav.classList.toggle('open'));
 });
-nav.addEventListener('click', function () {
+// Submenu de preços: abre e fecha no clique
+var sub = nav.querySelector('.sub button');
+sub.addEventListener('click', function () {
+  sub.setAttribute('aria-expanded', sub.getAttribute('aria-expanded') !== 'true');
+});
+document.addEventListener('click', function (e) {
+  if (!sub.contains(e.target)) sub.setAttribute('aria-expanded', 'false');
+});
+document.addEventListener('keydown', function (e) {
+  if (e.key === 'Escape') sub.setAttribute('aria-expanded', 'false');
+});
+nav.addEventListener('click', function (e) {
+  if (sub.contains(e.target)) return;
   nav.classList.remove('open'); menu.setAttribute('aria-expanded', 'false');
 });
