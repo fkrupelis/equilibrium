@@ -51,6 +51,6 @@ footer .insta:hover{background:var(--gold);color:#000}
 
 .spaces img[src*="bar.webp"]{object-position:45% 30%}
 
-.eco{display:grid;grid-template-columns:1fr 1.5fr;gap:56px;align-items:center}.eco>img{height:100%;max-height:680px}.eco ul{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:28px 32px;margin-top:2rem}.eco li i{font-size:1.5rem;color:var(--folha);margin-bottom:.5rem}.eco h3{font-size:1.15rem;margin-bottom:.25rem}
+.eco{display:grid;grid-template-columns:1fr 1.5fr;gap:56px;align-items:center}.eco>img{height:100%;max-height:680px}.eco ul{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:28px 32px;margin-top:2rem}.eco li i{font-size:1.5rem;color:var(--folha);margin-bottom:.5rem}.eco li:last-child:nth-child(odd){grid-column:1/-1}.eco h3{font-size:1.15rem;margin-bottom:.25rem}
 @media(max-width:800px){.eco{grid-template-columns:1fr;gap:28px}.eco>img{height:340px;object-position:50% 75%}}
 @media(max-width:480px){.eco ul{grid-template-columns:1fr;gap:22px}.eco li{display:grid;grid-template-columns:44px 1fr}.eco li i{grid-row:span 2;padding-top:.15rem}}
